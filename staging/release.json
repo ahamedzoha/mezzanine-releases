@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "build": "137",
+  "dmg": "Mezzanine-1.2.0.dmg",
+  "length": 30435585,
+  "edSignature": "PLTDuFbOldAlHhxqli538W7TQj77Q2SbGv+7JqNh21IH/nVojZb90qytxmdV+ADccBb34RjCxlrIxSBIzipJDw==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li>Crossfade between songs, an equalizer with Hold to Compare, and better automatic volume leveling.</li>\n<li>Match the source sample rate, with steadier gapless playback.</li>\n<li>Fixed: song downloads dropping partway when several ran at once.</li>\n<li>With the equalizer or crossfade on, a song you pick downloads in full before it plays, so both always apply. A big file can take a few seconds to start.</li>\n<li>Settings \u25b8 Music: choose crossfade, leveling, what happens after a video, and sound settings for each output. Your choices are kept on this Mac.</li>\n<li>New keys: \u21e7\u2318E equalizer on or off, \u2325\u21e7\u2318E compare without it, \u2325\u2318E equalizer settings, \u2325\u2318X crossfade on or off. All can be changed in Settings \u25b8 Shortcuts \u25b8 Music.</li>\n</ul>",
+  "pubDate": "Sat, 28 Nov 2026 21:13:54 GMT",
+  "commit": "e01861189edcf6819a81ff912414481ee386b4de"
+}
