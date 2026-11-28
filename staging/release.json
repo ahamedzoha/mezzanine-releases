@@ -1,0 +1,11 @@
+{
+  "version": "1.3.0",
+  "build": "142",
+  "dmg": "Mezzanine-1.3.0.dmg",
+  "length": 30784391,
+  "edSignature": "VmSNw8MT918hmoeRXROzuV7x2cUJ+ftZuR8XykdJKx1Ex60Nw8EqfxUmf9K6KPHIvw8PBXvJI7PwGdHKbsvCBg==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li><b>Now Playing.</b> Click the bar, or press \u2318L, and the song fills the window: the cover lit by its own music, the current lyric under it, and the transport beside it. Lyrics, Up Next and History open beside the cover (\u2325\u2318Y, \u2325\u2318U, or Y, Q and H in the room). Click a lyric to go to it; drag Up Next to reorder, \u232b removes.</li>\n<li>Synced lyrics from the server, or from LRCLIB when it has none. Turning off Settings \u25b8 Music \u25b8 Lyrics stops the online lookups, which send the song&#x27;s title, artist, album and length.</li>\n<li>A small player in the menu bar while music is queued (Settings \u25b8 Music can hide it).</li>\n<li>Sleep timer for music: End of Song, End of Queue, or 15 to 90 minutes, with a fade (Controls \u25b8 Sleep Timer, the room, the menu bar).</li>\n</ul>",
+  "pubDate": "Sat, 28 Nov 2026 22:34:49 GMT",
+  "commit": "faf0814c94fc3ba4fb464b533879bf176460b327"
+}
