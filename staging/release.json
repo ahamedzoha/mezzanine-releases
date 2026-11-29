@@ -1,0 +1,11 @@
+{
+  "version": "1.4.0",
+  "build": "145",
+  "dmg": "Mezzanine-1.4.0.dmg",
+  "length": 31065374,
+  "edSignature": "r7+xLPWajGXT9fQK0UAtTC8cLCf3aJ4cs1DABeOfOZ2WFREQ2NXM2iYDjMTXaVmTOMLni0osEwSFvtXZ0+RpCQ==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li><b>Radio.</b> Music \u25b8 Radio has stations built from your own library: Whole Library, Seldom Played, Year by Year and One Album, also on the Music page. Start Radio on any artist, album or song (\u2325\u21e7\u2318R). Two DJs work from what is playing: Drift wanders from song to nearest song, Echo puts a sound-alike after each song in Up Next. Bridge plays a path from one song&#x27;s sound to another&#x27;s.</li>\n<li>When a queue ends, similar music keeps playing (Settings \u25b8 Music \u25b8 Keep playing similar music). The End of Queue sleep timer stops it.</li>\n</ul>",
+  "pubDate": "Sun, 29 Nov 2026 06:12:22 GMT",
+  "commit": "909c6c78d1ee858283719d405481cd1a63818f62"
+}
