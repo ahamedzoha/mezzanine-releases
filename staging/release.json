@@ -1,0 +1,11 @@
+{
+  "version": "1.6.1",
+  "build": "163",
+  "dmg": "Mezzanine-1.6.1.dmg",
+  "length": 31601133,
+  "edSignature": "qGRQUm7QXCK3rpv77ZNjAC7w3uuKCF3Xc0WeUs7SP7NBaWz2/GJ2USMkFH9PUDsTPPdVwjeUTdl0YIKVlFByDA==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li><b>New songs are leveled right away.</b> Plex measures a song&#x27;s loudness only in its nightly maintenance, so a just-added song played much louder than the rest. Mezzanine now measures such songs itself (the same way Plex does) before they play.</li>\n<li><b>Boost</b> in Settings \u25b8 Sound: up to +12 dB more for music, films or both. Songs still match each other, and a limiter keeps peaks from clipping.</li>\n</ul>",
+  "pubDate": "Sun, 29 Nov 2026 08:45:32 GMT",
+  "commit": "f1af43a301974e272b6682d6d70f3dc299170390"
+}
