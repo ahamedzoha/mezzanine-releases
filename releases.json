@@ -1,0 +1,112 @@
+[
+  {
+    "version": "1.8.0",
+    "build": "171",
+    "dmg": "Mezzanine-1.8.0.dmg",
+    "length": 32615740,
+    "edSignature": "wYAWYWukd3DysFUucxhSDFFCitp2cQigI/KcF2AuP13R28qSr5UxfhamEt7OdlE9ewj0QYPNGrTlgVaw5Mp8AQ==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Discover</b> (Music \u25b8 Discover, \u2303\u2318D), with Aurral added in Settings \u25b8 Services: - Top Picks and &quot;Because You Like \u2026&quot; rows built from your taste, each with its match and why. - Explore by Sound: the sounds your suggestions share; pick one to wander. - Search Aurral for any artist, album or song, including what isn&#x27;t in your library. - Top Songs Now, chart artists and albums, with 30-second previews. - Made for You: Aurral&#x27;s mixes. Play and Shuffle the songs you have, right in Mezzanine. - Rediscover: suggestions already in your library, marked and a click away.</li>\n<li><b>Artist pages for anyone:</b> bio, tags, top songs with previews, the whole discography with Request on every album, and similar artists to keep walking. Open in Library and Start Radio when you have them.</li>\n<li><b>Requests:</b> what&#x27;s on its way and what arrived, and a notification when a requested album reaches your library.</li>\n<li><b>Your Taste:</b> the sounds and artists your suggestions grow from, how far they reach (Familiar, Balanced, Adventurous), what you&#x27;ve asked for more or less of (each undoable), and tags never to suggest. More / Less / Never on every suggestion.</li>\n<li>Previews pause your music and give it back when they end; \u2318. or Esc stops one.</li>\n<li>Smoother scrolling: posters no longer redraw on every frame while a page scrolls.</li>\n<li>Fixed: the &quot;When You Listen&quot; chart labelled every hour, so the labels ran together. It now marks 12 AM, 6 AM, 12 PM and 6 PM.</li>\n<li>Tautulli&#x27;s API key now travels in a request header instead of the web address.</li>\n<li>When a sign-in page (such as Authentik) answers instead of Tautulli, the Tautulli sheet says to use Tautulli&#x27;s address on your network.</li>\n</ul>",
+    "pubDate": "Tue, 01 Dec 2026 19:12:29 GMT",
+    "commit": "b24e463ca2aa65043fc2c4592353f9a82a77cc2e"
+  },
+  {
+    "version": "1.7.0",
+    "build": "166",
+    "dmg": "Mezzanine-1.7.0.dmg",
+    "length": 31991329,
+    "edSignature": "z45pnPov+N3m0eCGJyC2jt0QUSth/a7+U28S1pqyxm0zk06E9m+8DoyA+r9xPRTFdi4VHwK9aF5oyZCp1JYhCw==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Stats.</b> A new Stats page under Music (Go \u25b8 Stats, \u2303\u2318S): your listening time, plays, artists and days in a row for this week, month, year or all time, compared with the same point last time. Below that: your top artists, albums and songs, when in the day and week you listen, and a diary of each day&#x27;s albums.</li>\n<li><b>Year in Review.</b> Your year in music as cards (top artist, album and song, biggest day, longest run, busiest month, artists new to you, first song of the year), and Save Image\u2026 for a picture to share.</li>\n<li>Stats count your Plex server&#x27;s history, with each play counting the song&#x27;s length. Add <b>Tautulli</b> in Settings \u25b8 Services (its address and API key) for the time you really listened. Only your own profile&#x27;s history is read.</li>\n</ul>",
+    "pubDate": "Tue, 01 Dec 2026 12:30:27 GMT",
+    "commit": "f6ea70d287b88dff2f83f9aefffea039fbb2e667"
+  },
+  {
+    "version": "1.6.1",
+    "build": "163",
+    "dmg": "Mezzanine-1.6.1.dmg",
+    "length": 31601133,
+    "edSignature": "qGRQUm7QXCK3rpv77ZNjAC7w3uuKCF3Xc0WeUs7SP7NBaWz2/GJ2USMkFH9PUDsTPPdVwjeUTdl0YIKVlFByDA==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>New songs are leveled right away.</b> Plex measures a song&#x27;s loudness only in its nightly maintenance, so a just-added song played much louder than the rest. Mezzanine now measures such songs itself (the same way Plex does) before they play.</li>\n<li><b>Boost</b> in Settings \u25b8 Sound: up to +12 dB more for music, films or both. Songs still match each other, and a limiter keeps peaks from clipping.</li>\n</ul>",
+    "pubDate": "Sun, 29 Nov 2026 08:45:32 GMT",
+    "commit": "f1af43a301974e272b6682d6d70f3dc299170390"
+  },
+  {
+    "version": "1.6.0",
+    "build": "160",
+    "dmg": "Mezzanine-1.6.0.dmg",
+    "length": 31580067,
+    "edSignature": "hTzmEO6S7sCfy+9v774czE1RpjWniNn7wEQy/gQwONSEDVOjwW3o19dfWaJbizSAglaUsG/zot7vrg26yvPjAw==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Scrobbling.</b> New Settings \u25b8 Services: add ListenBrainz (your user token, or the address of a self-hosted server that speaks its API, such as Maloja) or Last.fm (your own free API account, then sign in through the browser). Songs you hear for half their length, or four minutes, are sent; skipping ahead doesn&#x27;t count. Listens wait while you&#x27;re offline and go out later. Services belong to the Plex profile in use, and their keys stay in your Keychain.</li>\n<li>If your Plex account is already connected to Last.fm, Plex scrobbles for you: add only ListenBrainz here, or each song counts twice on Last.fm.</li>\n<li>Fixed: the New Smart Mix sheet was cut off on the left.</li>\n</ul>",
+    "pubDate": "Sun, 29 Nov 2026 08:06:51 GMT",
+    "commit": "707c1f693a2e6fe66ab8377e016ea4027d223fc7"
+  },
+  {
+    "version": "1.5.0",
+    "build": "156",
+    "dmg": "Mezzanine-1.5.0.dmg",
+    "length": 31350755,
+    "edSignature": "MWhkQ2PDGWvEJhkBbJmi+EecYdjMV1wmdaLU3YueksnOoaoztMGuWdsIxC4LVi1d52nGuIuhs2g56cu047pADw==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Space plays and pauses.</b> On any page, Space now pauses or resumes the music, wherever the pointer is. It only starts something when no music is loaded. Resting the pointer on a cover no longer leaves it chosen; Return acts on what you picked with the keys.</li>\n<li><b>Easier seeking.</b> Point at the Now Playing bar and its progress line grows a handle; click or drag along the bottom of the bar to seek, with the time shown under the pointer.</li>\n<li><b>Filters</b> on Albums, Artists and Songs: genre, style, mood, decade, type, label, country, quality (lossy, lossless, hi-res) and plays, from the Filter button.</li>\n<li>Several editions of one album (Deluxe, Remastered\u2026) show as one; the album page lists them all.</li>\n<li><b>Edit your playlists.</b> Add to Playlist from any song, album or artist, or start a new one. On a playlist you made, \u232b removes a song, \u2325\u2191/\u2325\u2193 or a drag moves it, and \u2318Z undoes.</li>\n<li><b>Smart Mixes:</b> song lists from rules (mood, artist, quality, your rating, not played in a while\u2026), at the top of Playlists. They&#x27;re kept on this Mac.</li>\n<li>Spotlight finds your artists and albums. Shortcuts and Siri can play an album or artist, start radio from one, or play Whole Library radio.</li>\n</ul>",
+    "pubDate": "Sun, 29 Nov 2026 07:13:18 GMT",
+    "commit": "c7e1400d8d94cf7405083f5c036f138c2df08e29"
+  },
+  {
+    "version": "1.4.0",
+    "build": "145",
+    "dmg": "Mezzanine-1.4.0.dmg",
+    "length": 31065374,
+    "edSignature": "r7+xLPWajGXT9fQK0UAtTC8cLCf3aJ4cs1DABeOfOZ2WFREQ2NXM2iYDjMTXaVmTOMLni0osEwSFvtXZ0+RpCQ==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Radio.</b> Music \u25b8 Radio has stations built from your own library: Whole Library, Seldom Played, Year by Year and One Album, also on the Music page. Start Radio on any artist, album or song (\u2325\u21e7\u2318R). Two DJs work from what is playing: Drift wanders from song to nearest song, Echo puts a sound-alike after each song in Up Next. Bridge plays a path from one song&#x27;s sound to another&#x27;s.</li>\n<li>When a queue ends, similar music keeps playing (Settings \u25b8 Music \u25b8 Keep playing similar music). The End of Queue sleep timer stops it.</li>\n</ul>",
+    "pubDate": "Sun, 29 Nov 2026 06:12:22 GMT",
+    "commit": "909c6c78d1ee858283719d405481cd1a63818f62"
+  },
+  {
+    "version": "1.3.0",
+    "build": "142",
+    "dmg": "Mezzanine-1.3.0.dmg",
+    "length": 30784391,
+    "edSignature": "VmSNw8MT918hmoeRXROzuV7x2cUJ+ftZuR8XykdJKx1Ex60Nw8EqfxUmf9K6KPHIvw8PBXvJI7PwGdHKbsvCBg==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Now Playing.</b> Click the bar, or press \u2318L, and the song fills the window: the cover lit by its own music, the current lyric under it, and the transport beside it. Lyrics, Up Next and History open beside the cover (\u2325\u2318Y, \u2325\u2318U, or Y, Q and H in the room). Click a lyric to go to it; drag Up Next to reorder, \u232b removes.</li>\n<li>Synced lyrics from the server, or from LRCLIB when it has none. Turning off Settings \u25b8 Music \u25b8 Lyrics stops the online lookups, which send the song&#x27;s title, artist, album and length.</li>\n<li>A small player in the menu bar while music is queued (Settings \u25b8 Music can hide it).</li>\n<li>Sleep timer for music: End of Song, End of Queue, or 15 to 90 minutes, with a fade (Controls \u25b8 Sleep Timer, the room, the menu bar).</li>\n</ul>",
+    "pubDate": "Sat, 28 Nov 2026 22:34:49 GMT",
+    "commit": "faf0814c94fc3ba4fb464b533879bf176460b327"
+  },
+  {
+    "version": "1.2.0",
+    "build": "137",
+    "dmg": "Mezzanine-1.2.0.dmg",
+    "length": 30435585,
+    "edSignature": "PLTDuFbOldAlHhxqli538W7TQj77Q2SbGv+7JqNh21IH/nVojZb90qytxmdV+ADccBb34RjCxlrIxSBIzipJDw==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li>Crossfade between songs, an equalizer with Hold to Compare, and better automatic volume leveling.</li>\n<li>Match the source sample rate, with steadier gapless playback.</li>\n<li>Fixed: song downloads dropping partway when several ran at once.</li>\n<li>With the equalizer or crossfade on, a song you pick downloads in full before it plays, so both always apply. A big file can take a few seconds to start.</li>\n<li>Settings \u25b8 Music: choose crossfade, leveling, what happens after a video, and sound settings for each output. Your choices are kept on this Mac.</li>\n<li>New keys: \u21e7\u2318E equalizer on or off, \u2325\u21e7\u2318E compare without it, \u2325\u2318E equalizer settings, \u2325\u2318X crossfade on or off. All can be changed in Settings \u25b8 Shortcuts \u25b8 Music.</li>\n</ul>",
+    "pubDate": "Sat, 28 Nov 2026 21:13:54 GMT",
+    "commit": "e01861189edcf6819a81ff912414481ee386b4de"
+  },
+  {
+    "version": "1.1.0",
+    "build": "132",
+    "dmg": "Mezzanine-1.1.0.dmg",
+    "length": 30153917,
+    "edSignature": "RFPzhgml/aHznX1oGHuYm2Mmwwz2PLBsaRBkQSvTkKkwd+7fAwTe10afa0xNSQlmhT8uBPBlpWqA7qG9/ybmCA==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li><b>Music.</b> Your Plex music library is in the sidebar, with Artists, Albums, Songs and Playlists. Music opens on a wall of your newest albums and Plex&#x27;s music rows; albums, artists and playlists have their own pages, and Songs is a sortable table. Search and Quick Open find artists, albums and songs (Return opens, \u2318Return plays).</li>\n<li>Gapless playback, with loudness leveling that keeps an album&#x27;s own dynamics when it plays in order. Plays count on your server like any other Plex player.</li>\n<li>The Now Playing bar stays at the bottom of the window while you browse. The Controls menu and the media keys play and pause (\u2325Space), skip songs (\u2318\u2190 \u2318\u2192), jump 10 seconds (\u2325\u2318\u2190 \u2325\u2318\u2192) and set the volume; every Music key can be changed in Settings \u25b8 Shortcuts.</li>\n<li>Starting a film or episode pauses the music. While music plays the Mac stays awake, but the display can still sleep.</li>\n<li>Small grey text (row numbers, column headings) is a little brighter, easier to read.</li>\n</ul>",
+    "pubDate": "Sat, 28 Nov 2026 12:39:30 GMT",
+    "commit": "6ccd68f7f1adb94b2d39c7f358c381c45def84bd"
+  },
+  {
+    "version": "1.0.3",
+    "build": "123",
+    "dmg": "Mezzanine-1.0.3.dmg",
+    "length": 28917467,
+    "edSignature": "XRDeBLwAkYwhgskvkuAT7ZtsG2B+EHeQEYUDKtZIgCCcuuFONsBMiB6qMMoU7sfejP4A0ewONbgrkYvf8nRgCQ==",
+    "minimumSystemVersion": "26.0",
+    "notesHTML": "<ul>\n<li>Clicking a page in the sidebar (Home, a library, a title) no longer quits Mezzanine on macOS 27.2.</li>\n</ul>",
+    "pubDate": "Fri, 27 Nov 2026 14:18:35 GMT",
+    "commit": "2ee7a9ee4fd756af0041515cf24d05d2cdc45311"
+  }
+]
