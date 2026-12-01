@@ -1,0 +1,11 @@
+{
+  "version": "1.7.0",
+  "build": "166",
+  "dmg": "Mezzanine-1.7.0.dmg",
+  "length": 31991329,
+  "edSignature": "z45pnPov+N3m0eCGJyC2jt0QUSth/a7+U28S1pqyxm0zk06E9m+8DoyA+r9xPRTFdi4VHwK9aF5oyZCp1JYhCw==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li><b>Stats.</b> A new Stats page under Music (Go \u25b8 Stats, \u2303\u2318S): your listening time, plays, artists and days in a row for this week, month, year or all time, compared with the same point last time. Below that: your top artists, albums and songs, when in the day and week you listen, and a diary of each day&#x27;s albums.</li>\n<li><b>Year in Review.</b> Your year in music as cards (top artist, album and song, biggest day, longest run, busiest month, artists new to you, first song of the year), and Save Image\u2026 for a picture to share.</li>\n<li>Stats count your Plex server&#x27;s history, with each play counting the song&#x27;s length. Add <b>Tautulli</b> in Settings \u25b8 Services (its address and API key) for the time you really listened. Only your own profile&#x27;s history is read.</li>\n</ul>",
+  "pubDate": "Tue, 01 Dec 2026 12:30:27 GMT",
+  "commit": "f6ea70d287b88dff2f83f9aefffea039fbb2e667"
+}
