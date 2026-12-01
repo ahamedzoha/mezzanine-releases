@@ -1,0 +1,11 @@
+{
+  "version": "1.8.0",
+  "build": "171",
+  "dmg": "Mezzanine-1.8.0.dmg",
+  "length": 32615740,
+  "edSignature": "wYAWYWukd3DysFUucxhSDFFCitp2cQigI/KcF2AuP13R28qSr5UxfhamEt7OdlE9ewj0QYPNGrTlgVaw5Mp8AQ==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li><b>Discover</b> (Music \u25b8 Discover, \u2303\u2318D), with Aurral added in Settings \u25b8 Services: - Top Picks and &quot;Because You Like \u2026&quot; rows built from your taste, each with its match and why. - Explore by Sound: the sounds your suggestions share; pick one to wander. - Search Aurral for any artist, album or song, including what isn&#x27;t in your library. - Top Songs Now, chart artists and albums, with 30-second previews. - Made for You: Aurral&#x27;s mixes. Play and Shuffle the songs you have, right in Mezzanine. - Rediscover: suggestions already in your library, marked and a click away.</li>\n<li><b>Artist pages for anyone:</b> bio, tags, top songs with previews, the whole discography with Request on every album, and similar artists to keep walking. Open in Library and Start Radio when you have them.</li>\n<li><b>Requests:</b> what&#x27;s on its way and what arrived, and a notification when a requested album reaches your library.</li>\n<li><b>Your Taste:</b> the sounds and artists your suggestions grow from, how far they reach (Familiar, Balanced, Adventurous), what you&#x27;ve asked for more or less of (each undoable), and tags never to suggest. More / Less / Never on every suggestion.</li>\n<li>Previews pause your music and give it back when they end; \u2318. or Esc stops one.</li>\n<li>Smoother scrolling: posters no longer redraw on every frame while a page scrolls.</li>\n<li>Fixed: the &quot;When You Listen&quot; chart labelled every hour, so the labels ran together. It now marks 12 AM, 6 AM, 12 PM and 6 PM.</li>\n<li>Tautulli&#x27;s API key now travels in a request header instead of the web address.</li>\n<li>When a sign-in page (such as Authentik) answers instead of Tautulli, the Tautulli sheet says to use Tautulli&#x27;s address on your network.</li>\n</ul>",
+  "pubDate": "Tue, 01 Dec 2026 19:12:29 GMT",
+  "commit": "b24e463ca2aa65043fc2c4592353f9a82a77cc2e"
+}
