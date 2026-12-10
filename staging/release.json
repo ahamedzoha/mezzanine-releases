@@ -1,0 +1,11 @@
+{
+  "version": "1.8.1",
+  "build": "175",
+  "dmg": "Mezzanine-1.8.1.dmg",
+  "length": 32614141,
+  "edSignature": "hRnYhzWWrJqt2JFt8gazQeO2KYSDIEl5CEavygVRlv5XicdALyQELUu1vc0mnHSrT3RrIgRHkzY2dB0XEzDiCA==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li>Fixed: in a playlist of songs at different sample rates, the next song could sit silent at 0:00 until you moved the seek bar, or come in too early.</li>\n</ul>",
+  "pubDate": "Thu, 10 Dec 2026 08:29:54 GMT",
+  "commit": "dc968419c9d2ef42d6d2c7b4a9513bcb8fc8afd0"
+}
