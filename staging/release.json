@@ -1,0 +1,11 @@
+{
+  "version": "1.8.3",
+  "build": "179",
+  "dmg": "Mezzanine-1.8.3.dmg",
+  "length": 32688851,
+  "edSignature": "Jon9gnFGYE3WfBT/kGn0F2pNqIg1+0vzWuSCKYaTo6xJQnOf7RDyDYimiQ7txAJoO3BugSgJxjV8L7tzgXGTCw==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li>Ogg Vorbis songs now play like the rest of your music: the visualizer in Now Playing, the equalizer, your volume boost, crossfades and gapless joins all reach them, and the seek bar lands exactly. Before, they played on a separate decoder that none of that reached. The first play of each Vorbis song takes about a second longer while Mezzanine decodes it, and its decoded copy takes more room in the music cache.</li>\n</ul>",
+  "pubDate": "Sun, 20 Dec 2026 09:44:12 GMT",
+  "commit": "6bb7d1b7dd15b44f8face6b8be9143354a40b0dc"
+}
