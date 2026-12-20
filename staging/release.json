@@ -1,0 +1,11 @@
+{
+  "version": "1.8.2",
+  "build": "177",
+  "dmg": "Mezzanine-1.8.2.dmg",
+  "length": 32681163,
+  "edSignature": "1VQLbbaapfbFCSXsIXBuDdTu1aHEZSF/xdRd0kzln6aLHp1QLb4JMbuHnYPH5YDMdWtUAj6P6zm0rrXcvC2vAg==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li>Fixed: songs whose cover was added on the server after Mezzanine first saw them played with a blank cover in the bar and Now Playing, though lists showed it.</li>\n<li>Listens sent to ListenBrainz and Last.fm now carry the song&#x27;s MusicBrainz recording when Plex matched it, so they link to the right recording instead of a guess by name.</li>\n<li>Quitting right after a song sends its listen first (up to 3 seconds) instead of holding it until the next launch.</li>\n<li>Discover explains when Aurral was added with its admin key (which has no taste of its own) and how to use your own key, instead of showing empty rows.</li>\n</ul>",
+  "pubDate": "Sun, 20 Dec 2026 09:02:09 GMT",
+  "commit": "06b5bb5e5bc4b1f7099f25b4cc974ae2abc7c102"
+}
