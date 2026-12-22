@@ -1,0 +1,11 @@
+{
+  "version": "1.8.4",
+  "build": "181",
+  "dmg": "Mezzanine-1.8.4.dmg",
+  "length": 32707789,
+  "edSignature": "uvdwCZPMTF9xEdlHVOquE+kW5WsgOS7PEblon42ql+5Zyw/+NhjN0dGKDjliJeGF0kD4Xl6cdNb1BlGXoFuFAw==",
+  "minimumSystemVersion": "26.0",
+  "notesHTML": "<ul>\n<li>Fixed: lyrics that scrolled out of step with the song. Online lyrics are sometimes timed for another version of a song (a single with a longer intro, say), so the lines ran through the instrumental parts. Mezzanine now listens for where the singing is in the song&#x27;s file, on your Mac, once per song; lyrics that don&#x27;t match show without timing, with a note saying why.</li>\n</ul>",
+  "pubDate": "Tue, 22 Dec 2026 05:45:20 GMT",
+  "commit": "230795f917a293c8a30016621cd25076094e0b52"
+}
